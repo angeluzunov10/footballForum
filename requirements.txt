@@ -25,6 +25,7 @@ pure-eval==0.2.2
 pyfiglet==1.0.2
 Pygments==2.18.0
 python-dateutil==2.9.0.post0
+python-dotenv==1.2.1
 pytz==2024.1
 requests==2.31.0
 setuptools==69.1.1
