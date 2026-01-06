@@ -1,0 +1,9 @@
+.venv/
+venv/
+.idea/
+__pycache__/
+*.sqlite3
+staticfiles/
+mediafiles/
+.env
+footballForum.zip
